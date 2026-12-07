@@ -25,10 +25,10 @@ total_gb = total_mb / 1024
 transfer_seconds = (total_mb * 8) / speed_mbps
  
 if total_gb <= available_gb:
-    print("Storage result: FITS")
+    print("Storage result: The file fits in the available storage.")
     print("Remaining GB:", round(available_gb - total_gb, 2))
 else:
-    print("Storage result: DOES NOT FIT")
+    print("Storage result: DOES NOT FIT in the available storage.")
     print("Shortfall GB:", round(total_gb - available_gb, 2))
  
 if transfer_seconds < 60:
